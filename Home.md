@@ -1,0 +1,1 @@
+# Книги iPython notebook (Jupyter notebook) для курса "Введение в машинное обучение" на Coursera от Yandex и ВШЭ
